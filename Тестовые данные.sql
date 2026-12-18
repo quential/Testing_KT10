@@ -1,5 +1,3 @@
--- Временные таблицы. Запускайте этот файл и Запросы.sql в одном сеансе psql.
--- Даты вычисляются относительно CURRENT_DATE. Будущая дата проверяет верхнюю границу месяца.
 CREATE TEMP TABLE customers (
     customer_id integer PRIMARY KEY,
     full_name text NOT NULL
